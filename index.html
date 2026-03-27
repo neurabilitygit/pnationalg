@@ -73,8 +73,8 @@ a{color:inherit;text-decoration:none}
 .button.primary:hover{box-shadow:0 14px 32px rgba(197,146,75,.26)}
 .button.secondary{background:transparent;border-color:rgba(255,255,255,.16);color:#fff}
 .button.secondary:hover{border-color:var(--accent-2);color:var(--accent-2)}
-.hero{padding:5rem 0 3.25rem}
-.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2rem;align-items:stretch}
+.hero{padding:4.25rem 0 3.25rem}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(360px,.98fr);gap:2.25rem;align-items:start}
 .eyebrow{display:inline-flex;align-items:center;gap:.45rem;padding:.46rem .8rem;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-size:.92rem;color:#cfdae4;font-weight:600}
 .eyebrow::before{content:"";width:8px;height:8px;border-radius:999px;background:var(--accent)}
 h1,h2,h3{line-height:1.08;margin:0 0 1rem}
@@ -83,7 +83,7 @@ h2{font-size:clamp(2rem, 3.8vw, 3.3rem);letter-spacing:-.03em}
 h3{font-size:1.25rem}
 p{margin:0 0 1rem}
 .lead{font-size:1.12rem;color:#d3dde7;max-width:65ch}
-.hero-copy p.lead{max-width:60ch}
+.hero-copy{padding-top:.25rem}.hero-copy p.lead{max-width:34rem;font-size:1.06rem}.hero-copy .eyebrow{margin-bottom:1rem}
 .hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.5rem}
 .hero-card,.card,.form-shell,.quote-card,.metric-card,.program-card,.detail-panel{
   background:linear-gradient(180deg, rgba(23,35,52,.92), rgba(16,25,38,.96));
@@ -91,9 +91,9 @@ p{margin:0 0 1rem}
   border-radius:var(--radius);
   box-shadow:var(--shadow);
 }
-.hero-card{padding:1.2rem}
-.hero-visual{display:grid;gap:1rem}
-.hero-illustration{padding:1.1rem;border-radius:20px;background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.06)}
+.hero-card{padding:1.35rem}
+.hero-visual{display:grid;gap:1.1rem}
+.hero-illustration{padding:1rem;border-radius:20px;background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.06)}
 .hero-stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.95rem}
 .stat{padding:1rem 1.05rem;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.02)}
 .kicker{color:var(--accent-2);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem}
@@ -222,7 +222,7 @@ hr.soft{border:0;border-top:1px solid rgba(255,255,255,.08);margin:1.4rem 0}
     <div class="container hero-grid">
       <div class="hero-copy">
         <span class="eyebrow">Melville, New York • advisory-led commercial real estate finance</span>
-        <h1>Capital advisory for commercial real estate deals that need structure, lender fit, and steady execution.</h1>
+        <h1 class="hero-subhead">Capital advisory for commercial real estate deals that need structure, lender fit, and steady execution.</h1>
         <p class="lead">Peoples National Capital Group positions financing requests with more discipline from the start. The firm interviews the borrower, develops the financial strategy, packages the transaction for the right lending institutions, negotiates alternatives, and stays involved through closing and follow-up, according to the current public site.</p>
         <div class="badges">
           <span class="badge">Conventional</span>
@@ -281,7 +281,7 @@ hr.soft{border:0;border-top:1px solid rgba(255,255,255,.08);margin:1.4rem 0}
           <div class="hero-form-card form-shell" id="inquiry-form">
             <div class="kicker">Request financing review</div>
             <h2>Tell us what needs to get done.</h2>
-            <p class="small">This layout borrows the decisive, high-conversion feel of acom-capital while keeping the tone more disciplined and original.</p>
+            <p class="small">Share the deal, timing, property type, and capital need. The form is built to capture the facts needed for a serious financing review.</p>
             <div class="form-highlight">
               <div class="line"><span class="dot"></span><span>Response target presented as within 24 hours on the current public site.</span></div>
               <div class="line"><span class="dot"></span><span>Availability currently shown Monday to Friday 8:00 AM to 8:00 PM, Saturday 9:00 AM to 6:00 PM.</span></div>
@@ -418,7 +418,7 @@ hr.soft{border:0;border-top:1px solid rgba(255,255,255,.08);margin:1.4rem 0}
             <div style="margin-top:1rem"><label for="constraints">Challenges or watchpoints</label><textarea id="constraints" name="constraints" placeholder="Credit issues, timing pressure, lease-up, construction risk, documentation gaps, litigation, environmental items, or other lender concerns."></textarea></div>
           </fieldset>
 
-          <p class="form-note">ACOM’s public site repeatedly drives users toward a loan request across multiple financing programs and emphasizes a fast application process. This page adopts that operational idea for P National G while keeping the content original.</p>
+          
           <div class="hero-actions">
             <button class="button primary" type="submit">Submit loan application</button>
             <a class="button secondary" href="./contact.html">Prefer a simpler contact form</a>
@@ -428,12 +428,6 @@ hr.soft{border:0;border-top:1px solid rgba(255,255,255,.08);margin:1.4rem 0}
       </div>
 
       <div class="detail-panel">
-        <div class="kicker">How this page is positioned</div>
-        <h2>A sharper intake front end for serious financing requests.</h2>
-        <div class="form-highlight">
-          <div class="line"><span class="dot"></span><span>ACOM makes the application call-to-action visible in the main navigation and across program cards. This rebuild now does the same by routing the primary site CTA to a dedicated loan-application page.</span></div>
-          <div class="line"><span class="dot"></span><span>The page captures borrower identity, property details, loan purpose, timing, requested proceeds, and known deal strengths or constraints.</span></div>
-          <div class="line"><span class="dot"></span><span>The form is intentionally framed as advisory intake rather than an overpromised instant-approval workflow.</span></div>
         </div>
         <hr class="soft">
         <div class="kicker">Public business details</div>
