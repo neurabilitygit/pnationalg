@@ -1,0 +1,2 @@
+This package was updated so each HTML page includes inline CSS and inline SVG fallbacks in addition to the original linked assets.
+This helps the site render correctly in local file preview tools that do not reliably load sibling asset files from extracted folders or archive previews.

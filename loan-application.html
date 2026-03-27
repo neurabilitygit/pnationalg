@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | P National G</title>
+  <meta name="description" content="Submit a commercial real estate loan application to Peoples National Capital Group. Share borrower, property, and financing details through a structured intake form.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style id="inline-critical-css">
+:root{
+  --bg:#0d1622;
+  --bg-soft:#111d2d;
+  --surface:#132133;
+  --surface-2:#18283b;
+  --surface-3:#f5efe3;
+  --ink:#edf2f7;
+  --ink-dark:#18212b;
+  --muted:#9eb0c2;
+  --muted-dark:#5f6e7f;
+  --accent:#c5924b;
+  --accent-2:#e0b777;
+  --line:rgba(255,255,255,.10);
+  --line-strong:rgba(197,146,75,.35);
+  --shadow:0 24px 70px rgba(4,10,18,.34);
+  --radius:24px;
+  --max:1200px;
+  --success:#14381f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at top right, rgba(197,146,75,.14), transparent 28%),
+    radial-gradient(circle at left 10% top 0%, rgba(255,255,255,.06), transparent 24%),
+    linear-gradient(180deg, #0d1622 0%, #101b29 38%, #0d1622 100%);
+  line-height:1.65;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(calc(100% - 2rem), var(--max)); margin:0 auto}
+.site-header{
+  position:sticky; top:0; z-index:30;
+  backdrop-filter:saturate(180%) blur(18px);
+  background:rgba(10,18,28,.78);
+  border-bottom:1px solid rgba(255,255,255,.07);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;min-height:84px;gap:1.2rem}
+.brand{display:flex;align-items:center;gap:.95rem;font-weight:700;min-width:0}
+.brand-mark{width:46px;height:46px;flex:0 0 auto}
+.brand-text{display:block;line-height:1.05;letter-spacing:.01em}
+.brand-text small{display:block;color:var(--muted);font-weight:500;letter-spacing:.03em;margin-top:.22rem}
+.nav-toggle{display:none}
+.site-nav{display:flex;gap:1.25rem;align-items:center}
+.site-nav a{padding:.45rem .2rem;color:var(--muted);font-weight:600}
+.site-nav a.active,.site-nav a:hover{color:#fff}
+.button{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  padding:.95rem 1.2rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .2s ease, background .2s ease, border-color .2s ease, color .2s ease, box-shadow .2s ease;
+}
+.button:hover{transform:translateY(-1px)}
+.button.primary{background:linear-gradient(180deg, var(--accent-2), var(--accent)); color:#10161d; box-shadow:0 10px 28px rgba(197,146,75,.22)}
+.button.primary:hover{box-shadow:0 14px 32px rgba(197,146,75,.26)}
+.button.secondary{background:transparent;border-color:rgba(255,255,255,.16);color:#fff}
+.button.secondary:hover{border-color:var(--accent-2);color:var(--accent-2)}
+.hero{padding:5rem 0 3.25rem}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2rem;align-items:stretch}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;padding:.46rem .8rem;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-size:.92rem;color:#cfdae4;font-weight:600}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:999px;background:var(--accent)}
+h1,h2,h3{line-height:1.08;margin:0 0 1rem}
+h1{font-size:clamp(2.75rem, 6vw, 5.3rem);letter-spacing:-.04em;max-width:11ch}
+h2{font-size:clamp(2rem, 3.8vw, 3.3rem);letter-spacing:-.03em}
+h3{font-size:1.25rem}
+p{margin:0 0 1rem}
+.lead{font-size:1.12rem;color:#d3dde7;max-width:65ch}
+.hero-copy p.lead{max-width:60ch}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.5rem}
+.hero-card,.card,.form-shell,.quote-card,.metric-card,.program-card,.detail-panel{
+  background:linear-gradient(180deg, rgba(23,35,52,.92), rgba(16,25,38,.96));
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.hero-card{padding:1.2rem}
+.hero-visual{display:grid;gap:1rem}
+.hero-illustration{padding:1.1rem;border-radius:20px;background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.06)}
+.hero-stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.95rem}
+.stat{padding:1rem 1.05rem;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.02)}
+.kicker{color:var(--accent-2);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem}
+.stat strong{display:block;font-size:1.55rem;line-height:1.05;margin:.25rem 0 .35rem}
+.small{font-size:.92rem}
+.muted{color:var(--muted)}
+.section{padding:3.75rem 0}
+.section-sm{padding:2.4rem 0}
+.light-section{background:linear-gradient(180deg, #f6efe2, #efe4d1); color:var(--ink-dark); border-top:1px solid rgba(197,146,75,.18); border-bottom:1px solid rgba(197,146,75,.18)}
+.light-section .muted,.light-section p,.light-section li{color:var(--muted-dark)}
+.light-section .card,.light-section .metric-card,.light-section .program-card,.light-section .detail-panel,.light-section .quote-card{background:#fffdf8;border-color:rgba(24,33,43,.10);box-shadow:0 18px 40px rgba(24,33,43,.08)}
+.light-section .button.secondary{color:var(--ink-dark);border-color:rgba(24,33,43,.18)}
+.grid-2,.grid-3,.grid-4,.metrics-grid,.program-grid,.quote-grid,.detail-grid{display:grid;gap:1.2rem}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-4,.metrics-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.program-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.quote-grid{grid-template-columns:1.1fr .9fr}
+.detail-grid{grid-template-columns:.95fr 1.05fr}
+.card,.metric-card,.program-card,.detail-panel,.quote-card{padding:1.35rem}
+.metric-card strong{display:block;font-size:2rem;line-height:1;margin-bottom:.45rem;color:var(--accent)}
+.metric-card p{margin:0}
+.list{padding:0;margin:0;list-style:none}
+.list li{padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.light-section .list li{border-bottom:1px solid rgba(24,33,43,.08)}
+.list li:last-child{border-bottom:0}
+.notice{padding:1rem 1.1rem;border-left:4px solid var(--accent);background:rgba(197,146,75,.10);border-radius:14px;border:1px solid rgba(197,146,75,.22)}
+.badges{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.badge{padding:.48rem .74rem;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:#d9e2ec;font-weight:600;font-size:.9rem}
+.light-section .badge{background:#fff;border-color:rgba(24,33,43,.12);color:var(--ink-dark)}
+.page-hero{padding:3.75rem 0 1.25rem}
+.page-hero p{max-width:72ch;color:#d3dde7}
+.light-section .page-hero p{color:var(--muted-dark)}
+.form-shell{padding:1.3rem}
+.form-shell h2{font-size:1.6rem}
+.form-shell .small{color:#d5dde6}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+label{display:block;font-weight:700;margin-bottom:.38rem;color:#edf2f7}
+.light-section label{color:var(--ink-dark)}
+input,select,textarea{
+  width:100%;padding:.92rem 1rem;border-radius:16px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);font:inherit;color:var(--ink)
+}
+.light-section input,.light-section .light-field,input.light-field,
+.light-section select,.light-section textarea{background:#fff;border-color:rgba(24,33,43,.12);color:var(--ink-dark)}
+textarea{min-height:150px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#95a5b7}
+.form-note{font-size:.92rem;color:var(--muted);margin-top:1rem}
+.success-box{background:var(--success);border:1px solid rgba(124,208,133,.4);padding:1rem 1.1rem;border-radius:16px}
+.band{border-top:1px solid rgba(255,255,255,.07);border-bottom:1px solid rgba(255,255,255,.07);background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015))}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:1rem .9rem;text-align:left;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+.light-section .table th,.light-section .table td{border-bottom:1px solid rgba(24,33,43,.09)}
+.table th{color:var(--accent-2);font-size:.84rem;text-transform:uppercase;letter-spacing:.1em}
+.light-section .table th{color:#8f6730}
+.center{text-align:center}
+.icon-wrap{width:54px;height:54px;border-radius:18px;background:rgba(197,146,75,.11);border:1px solid rgba(197,146,75,.24);display:grid;place-items:center;margin-bottom:1rem;color:var(--accent-2);font-weight:800}
+.site-footer{padding:2.5rem 0 3rem;border-top:1px solid rgba(255,255,255,.08);margin-top:2rem;background:rgba(8,13,20,.5)}
+.footer-grid{display:grid;grid-template-columns:1.2fr .85fr .85fr;gap:1rem}
+.footer-links a{display:block;padding:.28rem 0;color:var(--muted)}
+.hero-copy .mini-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-top:1.4rem;max-width:720px}
+.mini-point{padding:.9rem 1rem;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.02)}
+.mini-point strong{display:block;margin-bottom:.25rem}
+.form-highlight{display:grid;gap:.75rem;margin-top:1rem}
+.form-highlight .line{display:flex;gap:.7rem;align-items:flex-start;color:#dbe5ef}
+.form-highlight .dot{width:10px;height:10px;border-radius:999px;background:var(--accent);margin-top:.45rem;flex:0 0 auto}
+.contact-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.contact-chip{padding:1rem 1.05rem;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.contact-chip strong{display:block;margin-bottom:.25rem}
+.quote-card blockquote{margin:0;font-size:1.06rem;line-height:1.8}
+.quote-card footer{margin-top:1rem;color:var(--muted)}
+.schedule-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.schedule-row{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.light-section .schedule-row{border-bottom:1px solid rgba(24,33,43,.09)}
+.schedule-row:last-child{border-bottom:0}
+.hero-form-card{padding:1.25rem 1.25rem 1.35rem}
+.hero-form-card h2{font-size:1.55rem;margin-bottom:.4rem}
+.hero-form-card .small{color:#cfd9e4}
+.program-card{display:flex;flex-direction:column;gap:.75rem}
+.program-card p{margin:0;color:#cdd8e3}
+.light-section .program-card p{color:var(--muted-dark)}
+.program-card .button{margin-top:auto;align-self:flex-start}
+.story-panel{position:relative;overflow:hidden}
+.story-panel::after{content:"";position:absolute;inset:auto -15% -30% auto;width:240px;height:240px;background:radial-gradient(circle, rgba(197,146,75,.22), transparent 70%);pointer-events:none}
+.compare-pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.compare-pillar{padding:1.1rem;border-radius:18px;border:1px solid rgba(24,33,43,.1);background:#fffdf8}
+.light-section .kicker{color:#9d712f}
+hr.soft{border:0;border-top:1px solid rgba(255,255,255,.08);margin:1.4rem 0}
+.light-section hr.soft{border-top-color:rgba(24,33,43,.08)}
+@media (max-width: 980px){
+  .hero-grid,.grid-4,.grid-3,.grid-2,.footer-grid,.form-grid,.program-grid,.metrics-grid,.quote-grid,.detail-grid,.contact-strip,.hero-copy .mini-points,.compare-pillars{grid-template-columns:1fr}
+  .site-nav{
+    position:fixed;inset:78px 1rem auto 1rem;background:#132033;border:1px solid var(--line);
+    border-radius:20px;padding:1rem;box-shadow:var(--shadow);display:none;flex-direction:column;align-items:flex-start
+  }
+  .site-nav.open{display:flex}
+  .nav-toggle{display:inline-flex;background:rgba(255,255,255,.04);color:#fff;border:1px solid var(--line);border-radius:14px;padding:.75rem .9rem}
+  h1{max-width:none}
+}
+
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="P National G home">
+      <span class="brand-mark brand-mark-inline" aria-hidden="true"><svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="40" y1="24" x2="212" y2="228" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0B777"/>
+      <stop offset="1" stop-color="#C5924B"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="220" height="220" rx="52" fill="#0F1926" stroke="url(#g)" stroke-width="8"/>
+  <path d="M76 186V70h55c34 0 55 18 55 47 0 28-21 45-55 45h-27v24H76Zm28-48h25c18 0 28-8 28-21s-10-21-28-21h-25v42Z" fill="url(#g)"/>
+  <path d="M180 186h-28v-24h28v24Z" fill="#F4E9D6"/>
+</svg></span>
+      <span class="brand-text">Peoples National Capital Group<small>Commercial real estate capital advisors</small></span>
+    </a>
+    <button class="nav-toggle" data-nav-toggle aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="site-nav" data-site-nav><a href="./index.html" class="">Home</a><a href="./services.html" class="">Services</a><a href="./about.html" class="">About</a><a href="./bio.html" class="">Bio</a><a href="./contact.html" class="">Contact</a><a class="button primary" href="./index.html#loan-application">Submit loan application</a></nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="kicker">Loan application</div>
+      <h1>Submit the core facts of the deal.</h1>
+      <p>This page gives Peoples National Capital Group a fuller loan-application intake flow modeled on the decisive application posture used by ACOM Capital, but rewritten for this site and focused on commercial real estate advisory intake. ACOM prominently pushes borrowers toward submitting a loan request and frames speed and deal structure as central to the process.</p>
+      <div class="badges">
+        <span class="badge">Commercial real estate focused</span>
+        <span class="badge">Borrower and sponsor details</span>
+        <span class="badge">Property and capital stack intake</span>
+        <span class="badge">Demo form for local testing</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section application-section">
+    <div class="container detail-grid">
+      <div class="form-shell story-panel">
+        <div class="section-head">
+          <div class="kicker">Application form</div>
+          <h2>Loan request intake</h2>
+          <p class="small">This demo stores submissions locally in the browser. Connect it to email, a CRM, or a secure back-end endpoint before using it in production.</p>
+        </div>
+        <form data-demo-form data-storage-key="pnationalg_last_loan_application" data-success-message="Thank you. The loan application has been captured locally in this site demo. Connect a secure CRM or form handler before going live." data-scroll-on-submit>
+          <fieldset class="fieldset">
+            <legend>Borrower and sponsor</legend>
+            <div class="form-grid">
+              <div><label for="firstName">First name</label><input id="firstName" name="firstName" required></div>
+              <div><label for="lastName">Last name</label><input id="lastName" name="lastName" required></div>
+              <div><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+              <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required></div>
+              <div><label for="company">Borrowing entity</label><input id="company" name="company" placeholder="Entity or sponsor name"></div>
+              <div><label for="role">Role</label><input id="role" name="role" placeholder="Principal, borrower, broker, advisor"></div>
+            </div>
+          </fieldset>
+
+          <div style="height:1rem"></div>
+
+          <fieldset class="fieldset">
+            <legend>Deal summary</legend>
+            <div class="form-grid-3">
+              <div><label for="loanPurpose">Loan purpose</label><select id="loanPurpose" name="loanPurpose"><option>Acquisition</option><option>Refinance</option><option>Construction</option><option>Bridge</option><option>Cash-out refinance</option><option>Recapitalization</option></select></div>
+              <div><label for="loanProgram">Program of interest</label><select id="loanProgram" name="loanProgram"><option>Conventional</option><option>SBA</option><option>FHA</option><option>Construction</option><option>Private money</option><option>Life company</option><option>Unsure, needs guidance</option></select></div>
+              <div><label for="timeline">Closing timeline</label><select id="timeline" name="timeline"><option>Within 7 days</option><option>Within 14 days</option><option>Within 30 days</option><option>30 to 60 days</option><option>More than 60 days</option></select></div>
+              <div><label for="propertyType">Property type</label><select id="propertyType" name="propertyType"><option>Multifamily</option><option>Mixed use</option><option>Office</option><option>Retail</option><option>Industrial</option><option>Hospitality</option><option>Land</option><option>Other</option></select></div>
+              <div><label for="occupancy">Occupancy</label><select id="occupancy" name="occupancy"><option>Investor</option><option>Owner occupied</option><option>Partially owner occupied</option><option>To be stabilized</option></select></div>
+              <div><label for="state">Property state</label><input id="state" name="state" placeholder="NY, NJ, FL, etc."></div>
+            </div>
+            <div style="margin-top:1rem"><label for="propertyAddress">Property address</label><input id="propertyAddress" name="propertyAddress" placeholder="Street, city, state, ZIP"></div>
+          </fieldset>
+
+          <div style="height:1rem"></div>
+
+          <fieldset class="fieldset">
+            <legend>Capital request</legend>
+            <div class="form-grid-3">
+              <div><label for="purchasePrice">Purchase price or current value</label><input id="purchasePrice" name="purchasePrice" placeholder="$"></div>
+              <div><label for="loanAmount">Requested loan amount</label><input id="loanAmount" name="loanAmount" placeholder="$"></div>
+              <div><label for="equityInjection">Equity contribution</label><input id="equityInjection" name="equityInjection" placeholder="$ or %"></div>
+              <div><label for="noi">NOI or annual revenue</label><input id="noi" name="noi" placeholder="$"></div>
+              <div><label for="dscr">DSCR, if known</label><input id="dscr" name="dscr" placeholder="Example 1.25x"></div>
+              <div><label for="exitStrategy">Exit strategy</label><input id="exitStrategy" name="exitStrategy" placeholder="Sale, refinance, hold"></div>
+            </div>
+          </fieldset>
+
+          <div style="height:1rem"></div>
+
+          <fieldset class="fieldset">
+            <legend>Documentation and conditions</legend>
+            <div class="checkbox-grid">
+              <label class="checkbox-item"><input type="checkbox" name="docs_available" value="Rent roll and operating statements available"><span>Rent roll and operating statements available</span></label>
+              <label class="checkbox-item"><input type="checkbox" name="docs_available" value="Borrower financial statements available"><span>Borrower financial statements available</span></label>
+              <label class="checkbox-item"><input type="checkbox" name="docs_available" value="Purchase contract or term sheet available"><span>Purchase contract or term sheet available</span></label>
+              <label class="checkbox-item"><input type="checkbox" name="docs_available" value="Appraisal or broker opinion available"><span>Appraisal or broker opinion available</span></label>
+            </div>
+            <div style="margin-top:1rem"><label for="strengths">What makes this deal financeable?</label><textarea id="strengths" name="strengths" placeholder="Property strengths, sponsor background, leasing, cash flow, collateral, or market story."></textarea></div>
+            <div style="margin-top:1rem"><label for="constraints">Challenges or watchpoints</label><textarea id="constraints" name="constraints" placeholder="Credit issues, timing pressure, lease-up, construction risk, documentation gaps, litigation, environmental items, or other lender concerns."></textarea></div>
+          </fieldset>
+
+          <p class="form-note">ACOM’s public site repeatedly drives users toward a loan request across multiple financing programs and emphasizes a fast application process. This page adopts that operational idea for P National G while keeping the content original.</p>
+          <div class="hero-actions">
+            <button class="button primary" type="submit">Submit loan application</button>
+            <a class="button secondary" href="./contact.html">Prefer a simpler contact form</a>
+          </div>
+          <p class="success-box" data-form-status hidden></p>
+        </form>
+      </div>
+
+      <div class="detail-panel">
+        <div class="kicker">How this page is positioned</div>
+        <h2>A sharper intake front end for serious financing requests.</h2>
+        <div class="form-highlight">
+          <div class="line"><span class="dot"></span><span>ACOM makes the application call-to-action visible in the main navigation and across program cards. This rebuild now does the same by routing the primary site CTA to a dedicated loan-application page.</span></div>
+          <div class="line"><span class="dot"></span><span>The page captures borrower identity, property details, loan purpose, timing, requested proceeds, and known deal strengths or constraints.</span></div>
+          <div class="line"><span class="dot"></span><span>The form is intentionally framed as advisory intake rather than an overpromised instant-approval workflow.</span></div>
+        </div>
+        <hr class="soft">
+        <div class="kicker">Public business details</div>
+        <div class="contact-strip" style="grid-template-columns:1fr; margin-top:.65rem">
+          <div class="contact-chip"><strong>Email</strong><a href="mailto:info@pnationalg.com">info@pnationalg.com</a></div>
+          <div class="contact-chip"><strong>Phone</strong><a href="tel:+19295935593">(929) 593-5593</a></div>
+          <div class="contact-chip"><strong>Office</strong>Melville, New York</div>
+        </div>
+        <hr class="soft">
+        <div class="kicker">Before going live</div>
+        <ul class="list">
+          <li>Send submissions to a secure mailbox, CRM, or encrypted intake workflow.</li>
+          <li>Add file-upload support only through a secure form provider or protected back-end storage.</li>
+          <li>Review privacy and consent language with counsel before collecting borrower financial documents.</li>
+          <li>Replace local demo storage with server-side handling and confirmation email delivery.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand" style="margin-bottom:.85rem">
+        <span class="brand-mark brand-mark-inline" aria-hidden="true"><svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="40" y1="24" x2="212" y2="228" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0B777"/>
+      <stop offset="1" stop-color="#C5924B"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="220" height="220" rx="52" fill="#0F1926" stroke="url(#g)" stroke-width="8"/>
+  <path d="M76 186V70h55c34 0 55 18 55 47 0 28-21 45-55 45h-27v24H76Zm28-48h25c18 0 28-8 28-21s-10-21-28-21h-25v42Z" fill="url(#g)"/>
+  <path d="M180 186h-28v-24h28v24Z" fill="#F4E9D6"/>
+</svg></span>
+        <span class="brand-text">Peoples National Capital Group<small>Commercial real estate capital advisors</small></span>
+      </div>
+      <p class="small muted">Melville, New York. This rebrand keeps the existing site structure while upgrading the visual system, messaging clarity, and inquiry experience.</p>
+    </div>
+    <div class="footer-links">
+      <strong>Pages</strong>
+      <a href="./index.html">Home</a>
+      <a href="./services.html">Services</a>
+      <a href="./about.html">About</a>
+      <a href="./bio.html">Bio</a>
+      <a href="./contact.html">Contact</a>
+      <a href="./index.html#loan-application">Loan application</a>
+    </div>
+    <div class="footer-links">
+      <strong>Reference</strong>
+      <a href="./privacy.html">Privacy policy</a>
+      <a href="./terms.html">Terms of use</a>
+      <a href="./comparison-notes.html">Comparison notes</a>
+      <a href="./copyright-review.html">Copyright review</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script>
+const toggle = document.querySelector('[data-nav-toggle]');
+const nav = document.querySelector('[data-site-nav]');
+
+if (toggle && nav) {
+  toggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', nav.classList.contains('open') ? 'true' : 'false');
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!nav.classList.contains('open')) return;
+    if (nav.contains(event.target) || toggle.contains(event.target)) return;
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && nav.classList.contains('open')) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', () => {
+    if (nav && nav.classList.contains('open')) {
+      nav.classList.remove('open');
+      toggle?.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+
+</script>
+<script src="assets/js/forms.js"></script>
+<script>
+
+(function(){
+  const forms = document.querySelectorAll('[data-demo-form]');
+  forms.forEach(form => {
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const status = form.querySelector('[data-form-status]');
+      const data = Object.fromEntries(new FormData(form).entries());
+      try{
+        localStorage.setItem('pnationalg_last_inquiry', JSON.stringify({...data, submittedAt:new Date().toISOString()}));
+      }catch(err){}
+      if(status){
+        status.hidden = false;
+        status.textContent = 'Thank you. Your inquiry has been captured locally in this site demo. Connect your CRM or form handler before going live.';
+      }
+      form.reset();
+    });
+  });
+})();
+
+</script>
+</body>
+</html>

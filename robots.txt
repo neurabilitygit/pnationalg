@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pnationalg.com/sitemap.xml
